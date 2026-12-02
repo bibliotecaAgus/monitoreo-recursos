@@ -1,5 +1,7 @@
 {
- "estado": "en_curso",
+ "estado": "fallida",
  "origen": "automatica",
- "inicio": "2026-12-02T15:21:56.002Z"
+ "inicio": "2026-12-02T15:21:56.002Z",
+ "fin": "2026-12-02T15:25:05.288Z",
+ "mensaje": "La sesión institucional venció; hay que renovar el login."
 }
