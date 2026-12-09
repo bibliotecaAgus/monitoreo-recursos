@@ -12,10 +12,10 @@
   "falla": "",
   "detalle": "",
   "carga_s": 3.3,
-  "revisado": "2026-12-09T19:03:55.325Z",
+  "revisado": "2026-12-09T20:34:11.216Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Arts & Humanities Database",
@@ -29,11 +29,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:04:00.587Z",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:34:17.128Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Biological Science Collection (Biomedicina)",
@@ -47,11 +47,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-09T19:04:06.752Z",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:34:22.996Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Canadian Business & Current Affairs Database",
@@ -65,11 +65,11 @@
   },
   "falla": "Contenido inesperado",
   "detalle": "No aparece: Acceso proporcionado por Universidad Agustiniana",
-  "carga_s": 9.7,
-  "revisado": "2026-12-09T19:04:18.448Z",
+  "carga_s": 9.5,
+  "revisado": "2026-12-09T20:34:34.558Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Canadian Newsstream",
@@ -83,11 +83,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:04:23.804Z",
+  "carga_s": 3.5,
+  "revisado": "2026-12-09T20:34:40.052Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Career and Technical Education (ProQuest)",
@@ -101,11 +101,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:04:29.314Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:34:45.294Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Computer Science Database",
@@ -119,11 +119,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-09T19:04:34.732Z",
+  "carga_s": 4.4,
+  "revisado": "2026-12-09T20:34:51.670Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Consumer Health Database",
@@ -137,11 +137,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-09T19:04:39.858Z",
+  "carga_s": 4,
+  "revisado": "2026-12-09T20:34:57.678Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Coronavirus Research Database (ProQuest)",
@@ -155,11 +155,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3,
-  "revisado": "2026-12-09T19:04:44.882Z",
+  "carga_s": 2.9,
+  "revisado": "2026-12-09T20:35:02.625Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Criminal Justice Database (ProQuest)",
@@ -173,11 +173,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:04:50.082Z",
+  "carga_s": 4.3,
+  "revisado": "2026-12-09T20:35:08.960Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "E-Collection",
@@ -191,119 +191,119 @@
   },
   "falla": "Contenido inesperado",
   "detalle": "No aparece: Exhibir todas las normas",
-  "carga_s": 7.4,
-  "revisado": "2026-12-09T19:04:59.491Z",
+  "carga_s": 8.3,
+  "revisado": "2026-12-09T20:35:19.248Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Engineering Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/engineeringjournals/fromDatabasesLayer?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "falla"
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/engineeringjournals/fromDatabasesLayer?accountid=25548",
-  "carga_s": 0.1,
-  "revisado": "2026-12-09T19:11:08.768Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 4.3,
+  "revisado": "2026-12-09T20:35:25.566Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Global Breaking Newswires",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/globalwires/news/?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
-   "proxy": "falla",
-   "login": null,
-   "sitio": null
+   "proxy": "ok",
+   "login": "ok",
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/globalwires/news/?accountid=25548",
-  "carga_s": 0,
-  "revisado": "2026-12-09T19:11:10.841Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:35:31.450Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Gran base de datos Premium",
   "proveedor": "enLegislación",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://uniagustiniana.enlegislacion.com/",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
-   "proxy": "falla",
-   "login": null,
-   "sitio": null
+   "proxy": "ok",
+   "login": "ok",
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://uniagustiniana.enlegislacion.com/",
-  "carga_s": 2.1,
-  "revisado": "2026-12-09T19:12:29.619Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:35:36.455Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Health & Medical Collection (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/healthcomplete?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
-   "proxy": "falla",
-   "login": null,
-   "sitio": null
+   "proxy": "ok",
+   "login": "ok",
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/healthcomplete?accountid=25548",
-  "carga_s": 0,
-  "revisado": "2026-12-09T19:12:31.679Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.3,
+  "revisado": "2026-12-09T20:35:41.728Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Healthcare Administration Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/index?accountid=25548&selectids=1006481,1006481",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
-   "proxy": "falla",
-   "login": null,
-   "sitio": null
+   "proxy": "ok",
+   "login": "ok",
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/index?accountid=25548&selectids=1006481,1006481",
-  "carga_s": 0,
-  "revisado": "2026-12-09T19:12:33.754Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:35:46.731Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "International Newsstream (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/internationalnews1/index?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
-   "proxy": "falla",
-   "login": null,
-   "sitio": null
+   "proxy": "ok",
+   "login": "ok",
+   "sitio": "ok"
   },
-  "falla": "Error de conexión",
-  "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/internationalnews1/index?accountid=25548",
-  "carga_s": 0,
-  "revisado": "2026-12-09T19:12:35.846Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:35:51.975Z",
   "origen": "equipo",
-  "disponibilidad": 0.892,
-  "validaciones": 37
+  "disponibilidad": 0.895,
+  "validaciones": 38
  },
  {
   "recurso": "Legiscomex",
@@ -317,11 +317,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 9.1,
-  "revisado": "2026-12-09T19:13:22.616Z",
+  "carga_s": 12.7,
+  "revisado": "2026-12-09T20:36:06.680Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Library Science Database (ProQuest)",
@@ -335,11 +335,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-09T19:13:28.469Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:36:11.646Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Linguistics Database (ProQuest)",
@@ -353,11 +353,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:13:33.777Z",
+  "carga_s": 3.1,
+  "revisado": "2026-12-09T20:36:16.739Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Materials Science Database",
@@ -371,11 +371,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:13:39.313Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:36:22.161Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Military Database (ProQuest)",
@@ -390,10 +390,10 @@
   "falla": "",
   "detalle": "",
   "carga_s": 3.3,
-  "revisado": "2026-12-09T19:13:44.592Z",
+  "revisado": "2026-12-09T20:36:27.434Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Nursing & Allied Health Database",
@@ -407,11 +407,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.3,
-  "revisado": "2026-12-09T19:13:51.950Z",
+  "carga_s": 4.8,
+  "revisado": "2026-12-09T20:36:34.241Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Political Science Database",
@@ -426,10 +426,10 @@
   "falla": "",
   "detalle": "",
   "carga_s": 3.4,
-  "revisado": "2026-12-09T19:13:57.351Z",
+  "revisado": "2026-12-09T20:36:39.686Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest Central Premium",
@@ -443,11 +443,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 6.1,
-  "revisado": "2026-12-09T19:14:05.475Z",
+  "carga_s": 5.9,
+  "revisado": "2026-12-09T20:36:47.597Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Publicly Available Content Database",
@@ -461,11 +461,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:14:10.835Z",
+  "carga_s": 3.5,
+  "revisado": "2026-12-09T20:36:53.095Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Public Health Database",
@@ -479,11 +479,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:14:16.320Z",
+  "carga_s": 3.7,
+  "revisado": "2026-12-09T20:36:58.751Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Religion Database (ProQuest)",
@@ -497,29 +497,29 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:14:21.691Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:37:04.019Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrl/index?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "falla"
+   "sitio": "ok"
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: Research Library",
-  "carga_s": 10.9,
-  "revisado": "2026-12-09T19:14:34.661Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:37:09.242Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Social Science Database (ProQuest)",
@@ -533,11 +533,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:14:41.396Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:37:14.419Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Sociology Database (ProQuest)",
@@ -551,11 +551,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:14:46.733Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:37:19.617Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "US Newsstream",
@@ -569,11 +569,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.9,
-  "revisado": "2026-12-09T19:14:52.707Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:37:24.976Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Virtual Pro",
@@ -587,11 +587,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:14:57.969Z",
+  "carga_s": 3.5,
+  "revisado": "2026-12-09T20:37:30.465Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "OpenAire",
@@ -605,11 +605,11 @@
   },
   "falla": "Dominio inesperado",
   "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.openaire.eu",
-  "carga_s": 6.7,
-  "revisado": "2026-12-09T19:15:06.665Z",
+  "carga_s": 6.6,
+  "revisado": "2026-12-09T20:37:39.084Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Ebook Central",
@@ -623,11 +623,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 2.1,
-  "revisado": "2026-12-09T19:15:10.763Z",
+  "carga_s": 1.4,
+  "revisado": "2026-12-09T20:37:42.484Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Education Research Index",
@@ -641,11 +641,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:15:16.357Z",
+  "carga_s": 3.1,
+  "revisado": "2026-12-09T20:37:47.611Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Eric",
@@ -659,11 +659,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:15:21.646Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:37:52.658Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Supplemental Education Index",
@@ -677,29 +677,29 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:15:27.249Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:37:57.684Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Agrícola",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/agricolamodule?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "falla"
+   "sitio": "ok"
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: AGRICOLA",
-  "carga_s": 10.4,
-  "revisado": "2026-12-09T19:15:39.704Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:38:03.126Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "ASFA: Aquatic Sciences and Fisheries Abstracts",
@@ -713,11 +713,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-09T19:15:46.639Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:38:08.142Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 1: Biological Sciences & Living Resources",
@@ -731,11 +731,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:15:52.209Z",
+  "carga_s": 3.3,
+  "revisado": "2026-12-09T20:38:13.411Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 2: Ocean Technology, Policy & Non-Living Resources",
@@ -749,11 +749,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:15:57.822Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:38:18.624Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 3: Aquatic Pollution & Environmental Quality",
@@ -767,11 +767,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4,
-  "revisado": "2026-12-09T19:16:03.815Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:38:23.988Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) Aquaculture Abstracts",
@@ -785,11 +785,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4.4,
-  "revisado": "2026-12-09T19:16:10.251Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:38:29.246Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) Marine Biotechnology Abstracts",
@@ -803,11 +803,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4.1,
-  "revisado": "2026-12-09T19:16:16.352Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:38:34.490Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Oceanic Abstracts",
@@ -821,11 +821,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.9,
-  "revisado": "2026-12-09T19:16:32.289Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:38:39.539Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Environmental Science Index",
@@ -839,11 +839,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.9,
-  "revisado": "2026-12-09T19:16:38.231Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:38:44.588Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Global Newsstream Collection",
@@ -857,11 +857,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-09T19:16:44.067Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:38:49.567Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Humanities Index",
@@ -875,11 +875,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-09T19:16:49.832Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:38:54.804Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Meteorological & Geoastrophysical Abstracts",
@@ -893,11 +893,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-09T19:16:55.689Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:39:00.199Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Applied & Life Sciences",
@@ -911,11 +911,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.5,
-  "revisado": "2026-12-09T19:17:03.228Z",
+  "carga_s": 4.6,
+  "revisado": "2026-12-09T20:39:06.778Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Advanced Technologies & Computer Science Collection",
@@ -929,11 +929,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-09T19:17:09.082Z",
+  "carga_s": 3.1,
+  "revisado": "2026-12-09T20:39:11.852Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Engineering Collection",
@@ -947,11 +947,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-09T19:17:14.784Z",
+  "carga_s": 3,
+  "revisado": "2026-12-09T20:39:16.847Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Materials Science Collection",
@@ -965,11 +965,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:17:20.349Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:39:22.084Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Business",
@@ -983,11 +983,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 7.9,
-  "revisado": "2026-12-09T19:17:30.246Z",
+  "carga_s": 8,
+  "revisado": "2026-12-09T20:39:32.052Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Education",
@@ -1001,11 +1001,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.1,
-  "revisado": "2026-12-09T19:17:37.405Z",
+  "carga_s": 6.8,
+  "revisado": "2026-12-09T20:39:40.829Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Education Magazine Archive",
@@ -1019,11 +1019,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.9,
-  "revisado": "2026-12-09T19:17:43.339Z",
+  "carga_s": 3.7,
+  "revisado": "2026-12-09T20:39:46.566Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Health & Nursing",
@@ -1037,11 +1037,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.8,
-  "revisado": "2026-12-09T19:17:51.184Z",
+  "carga_s": 5.6,
+  "revisado": "2026-12-09T20:39:54.132Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "British Nursing Collection",
@@ -1055,11 +1055,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:17:56.728Z",
+  "carga_s": 5.5,
+  "revisado": "2026-12-09T20:40:01.607Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Health & Medical Research Collection",
@@ -1073,11 +1073,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:18:02.036Z",
+  "carga_s": 5.2,
+  "revisado": "2026-12-09T20:40:08.862Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Psychology",
@@ -1091,11 +1091,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 7.3,
-  "revisado": "2026-12-09T19:18:11.418Z",
+  "carga_s": 8.5,
+  "revisado": "2026-12-09T20:40:19.421Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Religion & Philosophy",
@@ -1109,11 +1109,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4.3,
-  "revisado": "2026-12-09T19:18:17.701Z",
+  "carga_s": 5,
+  "revisado": "2026-12-09T20:40:26.415Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Philosophy Research Collection",
@@ -1127,11 +1127,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:18:23.060Z",
+  "carga_s": 4.1,
+  "revisado": "2026-12-09T20:40:32.498Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Religion Archive Collection",
@@ -1145,11 +1145,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:18:28.672Z",
+  "carga_s": 4,
+  "revisado": "2026-12-09T20:40:38.482Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Social Sciences",
@@ -1163,11 +1163,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4.9,
-  "revisado": "2026-12-09T19:18:35.577Z",
+  "carga_s": 5.1,
+  "revisado": "2026-12-09T20:40:45.595Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Criminology Collection",
@@ -1181,11 +1181,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-09T19:18:41.209Z",
+  "carga_s": 3.3,
+  "revisado": "2026-12-09T20:40:50.863Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Library & Information Science Collection",
@@ -1199,29 +1199,29 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:18:46.581Z",
+  "carga_s": 3.5,
+  "revisado": "2026-12-09T20:40:56.343Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Linguistics Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/linguistics1?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "falla"
+   "sitio": "ok"
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: Linguistics Collection",
-  "carga_s": 11.2,
-  "revisado": "2026-12-09T19:18:59.778Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:41:02.299Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Politics Collection",
@@ -1235,11 +1235,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:19:15.310Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:41:07.702Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Sociology & Social Sciences Collection",
@@ -1254,10 +1254,10 @@
   "falla": "",
   "detalle": "",
   "carga_s": 3.2,
-  "revisado": "2026-12-09T19:19:20.543Z",
+  "revisado": "2026-12-09T20:41:12.885Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "ProQuest One Sustainability",
@@ -1271,29 +1271,29 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 8.1,
-  "revisado": "2026-12-09T19:19:30.721Z",
+  "carga_s": 7.3,
+  "revisado": "2026-12-09T20:41:22.150Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: Business",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlbusiness?accountid=25548",
-  "estado": "Con falla",
+  "estado": "Disponible",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "falla"
+   "sitio": "ok"
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: Research Library: Business",
-  "carga_s": 10.3,
-  "revisado": "2026-12-09T19:19:43.062Z",
+  "falla": "",
+  "detalle": "",
+  "carga_s": 3.1,
+  "revisado": "2026-12-09T20:41:27.251Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: Health & Medicine",
@@ -1307,11 +1307,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:19:58.334Z",
+  "carga_s": 3.2,
+  "revisado": "2026-12-09T20:41:32.411Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: History",
@@ -1325,11 +1325,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:04.523Z",
+  "carga_s": 6.2,
+  "revisado": "2026-12-09T20:41:40.639Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: Literature & Language",
@@ -1343,11 +1343,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:09.801Z",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:41:46.502Z",
   "origen": "equipo",
-  "disponibilidad": 0.946,
-  "validaciones": 37
+  "disponibilidad": 0.947,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: Science & Technology",
@@ -1361,11 +1361,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:14.988Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:41:51.950Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: Social Sciences",
@@ -1379,11 +1379,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 4.4,
-  "revisado": "2026-12-09T19:20:21.369Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:41:57.324Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Research Library: The Arts",
@@ -1397,11 +1397,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:20:26.690Z",
+  "carga_s": 4.6,
+  "revisado": "2026-12-09T20:42:03.891Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: Business",
@@ -1415,11 +1415,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-09T19:20:32.021Z",
+  "carga_s": 4.9,
+  "revisado": "2026-12-09T20:42:10.804Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: Health & Medicine",
@@ -1433,11 +1433,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:37.220Z",
+  "carga_s": 4,
+  "revisado": "2026-12-09T20:42:16.828Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: History",
@@ -1451,11 +1451,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:20:42.713Z",
+  "carga_s": 4.5,
+  "revisado": "2026-12-09T20:42:23.306Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: Literature & Language",
@@ -1469,11 +1469,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:47.897Z",
+  "carga_s": 3.7,
+  "revisado": "2026-12-09T20:42:29.009Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 37
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: Science & Technology",
@@ -1487,11 +1487,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-09T19:20:53.004Z",
+  "carga_s": 4,
+  "revisado": "2026-12-09T20:42:35.043Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: Social Sciences",
@@ -1505,11 +1505,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-09T19:20:58.248Z",
+  "carga_s": 3.8,
+  "revisado": "2026-12-09T20:42:40.831Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Career & Technical Education Database: The Arts",
@@ -1524,10 +1524,10 @@
   "falla": "",
   "detalle": "",
   "carga_s": 3.5,
-  "revisado": "2026-12-09T19:21:03.782Z",
+  "revisado": "2026-12-09T20:42:46.353Z",
   "origen": "equipo",
-  "disponibilidad": 0.919,
-  "validaciones": 37
+  "disponibilidad": 0.921,
+  "validaciones": 38
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Business",
@@ -1541,11 +1541,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-09T19:21:09.277Z",
+  "carga_s": 3.8,
+  "revisado": "2026-12-09T20:42:52.204Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Health & Medicine",
@@ -1559,11 +1559,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-09T19:21:14.403Z",
+  "carga_s": 3.9,
+  "revisado": "2026-12-09T20:42:58.075Z",
   "origen": "equipo",
-  "disponibilidad": 0.973,
-  "validaciones": 37
+  "disponibilidad": 0.974,
+  "validaciones": 38
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: History",
@@ -1577,11 +1577,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.6,
-  "revisado": "2026-11-26T17:12:35.005Z",
+  "carga_s": 4,
+  "revisado": "2026-12-09T20:43:04.113Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 36
+  "validaciones": 37
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Literature & Language",
@@ -1595,11 +1595,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-11-26T17:12:40.514Z",
+  "carga_s": 3.3,
+  "revisado": "2026-12-09T20:43:09.456Z",
   "origen": "equipo",
-  "disponibilidad": 0.972,
-  "validaciones": 36
+  "disponibilidad": 0.973,
+  "validaciones": 37
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Science & Technology",
@@ -1613,11 +1613,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 6.6,
-  "revisado": "2026-11-26T17:12:49.187Z",
+  "carga_s": 3.7,
+  "revisado": "2026-12-09T20:43:15.123Z",
   "origen": "equipo",
-  "disponibilidad": 0.972,
-  "validaciones": 36
+  "disponibilidad": 0.973,
+  "validaciones": 37
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Social Sciences",
@@ -1631,11 +1631,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-11-26T17:12:54.947Z",
+  "carga_s": 3.6,
+  "revisado": "2026-12-09T20:43:20.696Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 36
+  "validaciones": 37
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: The Arts",
@@ -1649,11 +1649,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-11-26T17:13:00.066Z",
+  "carga_s": 5,
+  "revisado": "2026-12-09T20:43:27.706Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 36
+  "validaciones": 37
  },
  {
   "recurso": "El Tiempo",
@@ -1667,11 +1667,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 0.4,
-  "revisado": "2026-11-26T17:13:02.472Z",
+  "carga_s": 0.5,
+  "revisado": "2026-12-09T20:43:30.241Z",
   "origen": "equipo",
-  "disponibilidad": 0.972,
-  "validaciones": 36
+  "disponibilidad": 0.973,
+  "validaciones": 37
  },
  {
   "recurso": "Revista Derecho y Sociedad",
@@ -1685,11 +1685,11 @@
   },
   "falla": "Error de conexión",
   "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://revistas-unicordoba-edu-co.recursoselectronicos.uniagustiniana.edu.co/index.php/dersoc",
-  "carga_s": 0,
-  "revisado": "2026-11-26T17:13:04.516Z",
+  "carga_s": 0.7,
+  "revisado": "2026-12-09T20:43:32.956Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 36
+  "validaciones": 37
  },
  {
   "recurso": "E-Libro",
@@ -1703,11 +1703,11 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 1.5,
-  "revisado": "2026-11-26T17:13:08.063Z",
+  "carga_s": 3.4,
+  "revisado": "2026-12-09T20:43:38.403Z",
   "origen": "equipo",
   "disponibilidad": 1,
-  "validaciones": 36
+  "validaciones": 37
  },
  {
   "recurso": "Bibliotele",
@@ -1721,10 +1721,10 @@
   },
   "falla": "",
   "detalle": "",
-  "carga_s": 5.1,
-  "revisado": "2026-11-26T17:13:15.186Z",
+  "carga_s": 8.2,
+  "revisado": "2026-12-09T20:43:48.668Z",
   "origen": "equipo",
-  "disponibilidad": 0.889,
-  "validaciones": 36
+  "disponibilidad": 0.892,
+  "validaciones": 37
  }
 ]

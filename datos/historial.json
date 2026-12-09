@@ -1330,5 +1330,17 @@
   "proxy_ok": 81,
   "sitio_ok": 74,
   "carga_mediana_s": 3.5
+ },
+ {
+  "fecha": "2026-12-09T20:34:07.930Z",
+  "origen": "equipo",
+  "sesion": "OK",
+  "revisados": 96,
+  "disponibles": 92,
+  "con_fallas": 4,
+  "disponibilidad": 0.958,
+  "proxy_ok": 94,
+  "sitio_ok": 92,
+  "carga_mediana_s": 3.5
  }
 ]
