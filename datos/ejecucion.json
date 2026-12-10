@@ -1,5 +1,7 @@
 {
- "estado": "en_curso",
+ "estado": "fallida",
  "origen": "automatica",
- "inicio": "2026-12-10T17:01:13.750Z"
+ "inicio": "2026-12-10T17:01:13.750Z",
+ "fin": "2026-12-10T17:01:19.349Z",
+ "mensaje": "La validación se interrumpió (el equipo entró en espera o se cerró el navegador)."
 }
