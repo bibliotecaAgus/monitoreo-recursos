@@ -3,55 +3,55 @@
   "recurso": "Advanced Technologies & Aerospace Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/hightechjournals/fromDatabasesLayer?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:01:42.715Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:26:19.509Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Arts & Humanities Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/artshumanities/arts/fromDatabasesLayer?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:01:48.208Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:26:28.030Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Biological Science Collection (Biomedicina)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/biologicalscience1",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:01:53.735Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:26:36.400Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Canadian Business & Current Affairs Database",
@@ -59,539 +59,539 @@
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacomplete/index?accountid=2554",
   "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "falla"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: Acceso proporcionado por Universidad Agustiniana",
-  "carga_s": 9.6,
-  "revisado": "2026-12-10T17:02:05.395Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:26:44.767Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 39
+  "validaciones": 40
  },
  {
   "recurso": "Canadian Newsstream",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/canadiannews/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:02:10.613Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:26:52.210Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Career and Technical Education (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/career/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4,
-  "revisado": "2026-12-10T17:02:16.602Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:27:00.663Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Computer Science Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/compscijour",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:02:21.960Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:27:08.928Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Consumer Health Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/index?accountid=25548&selectids=1006520,1006520",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.9,
-  "revisado": "2026-12-10T17:02:27.841Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:27:17.089Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Coronavirus Research Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/coronavirus",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-10T17:02:33.023Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:27:25.538Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Criminal Justice Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/criminaljusticeperiodicals/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.7,
-  "revisado": "2026-12-10T17:02:39.744Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:27:34.555Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "E-Collection",
   "proveedor": "ICONTEC",
   "url": "https://itmsp.museknowledge.com/UniAgu?groupID=1&action=source&sourceID=ICONTECeCollection",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 1.7,
-  "revisado": "2026-12-10T17:02:43.477Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba ecollection.icontec.org",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:27:43.021Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Engineering Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/engineeringjournals/fromDatabasesLayer?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:02:49.926Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:27:51.257Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Global Breaking Newswires",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/globalwires/news/?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:02:56.353Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:27:59.665Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Gran base de datos Premium",
   "proveedor": "enLegislación",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://uniagustiniana.enlegislacion.com/",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 2.8,
-  "revisado": "2026-12-10T17:03:02.138Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba uniagustiniana.enlegislacion.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:28:08.005Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Health & Medical Collection (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/healthcomplete?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4,
-  "revisado": "2026-12-10T17:03:08.836Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.8,
+  "revisado": "2026-12-11T13:28:16.635Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Healthcare Administration Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/index?accountid=25548&selectids=1006481,1006481",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:03:14.724Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.6,
+  "revisado": "2026-12-11T13:28:25.411Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "International Newsstream (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/internationalnews1/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:03:21.064Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:28:33.645Z",
   "origen": "equipo",
-  "disponibilidad": 0.897,
-  "validaciones": 39
+  "disponibilidad": 0.875,
+  "validaciones": 40
  },
  {
   "recurso": "Legiscomex",
   "proveedor": "Legis",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.legiscomex.com/",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 10.9,
-  "revisado": "2026-12-10T17:03:35.011Z",
+  "falla": "Sin respuesta",
+  "detalle": "Sin respuesta en 45000 ms",
+  "carga_s": 145.6,
+  "revisado": "2026-12-11T13:31:02.038Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Library Science Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/libraryscience/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 6.7,
-  "revisado": "2026-12-10T17:03:43.718Z",
+  "falla": "Error de conexión",
+  "detalle": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/libraryscience/index?accountid=25548",
+  "carga_s": 0,
+  "revisado": "2026-12-11T13:31:04.524Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Linguistics Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/linguistics/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:03:48.909Z",
+  "falla": "Error de conexión",
+  "detalle": "page.goto: net::ERR_ADDRESS_UNREACHABLE at https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/linguistics/index?accountid=25548",
+  "carga_s": 0,
+  "revisado": "2026-12-11T13:31:06.580Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Materials Science Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/materialsscijournals/fromDatabasesLayer?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:03:54.266Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 8.5,
+  "revisado": "2026-12-11T13:35:43.533Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Military Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/military/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:03:59.592Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.7,
+  "revisado": "2026-12-11T13:35:52.229Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Nursing & Allied Health Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/nahp",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.8,
-  "revisado": "2026-12-10T17:04:07.402Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:00.472Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Political Science Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/politicalscience/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-10T17:04:13.074Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:08.757Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest Central Premium",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/centralnew?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 6.2,
-  "revisado": "2026-12-10T17:04:21.322Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:17.084Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Publicly Available Content Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/publiccontent/fromDatabasesLayer?accountid=25548uniagus",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-10T17:04:27.011Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:36:25.710Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Public Health Database",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/publichealth/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-10T17:04:32.745Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:34.254Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Religion Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/religion/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.6,
-  "revisado": "2026-12-10T17:04:39.347Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:42.309Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrl/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-10T17:04:45.155Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:50.551Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Social Science Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/socscijournals/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.2,
-  "revisado": "2026-12-10T17:04:52.598Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:36:58.884Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Sociology Database (ProQuest)",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/sociology/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:04:58.001Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.6,
+  "revisado": "2026-12-11T13:37:07.299Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "US Newsstream",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/usnews/index?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.3,
-  "revisado": "2026-12-10T17:05:05.384Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:37:15.621Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Virtual Pro",
   "proveedor": "Virtual Pro",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.virtualpro.co/instituciones/universidad-agustiniana",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 7.9,
-  "revisado": "2026-12-10T17:05:15.282Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.virtualpro.co",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:37:23.712Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "OpenAire",
@@ -605,1073 +605,1073 @@
   },
   "falla": "Dominio inesperado",
   "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.openaire.eu",
-  "carga_s": 8.4,
-  "revisado": "2026-12-10T17:05:25.730Z",
+  "carga_s": 5.7,
+  "revisado": "2026-12-11T13:37:32.083Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 39
+  "validaciones": 40
  },
  {
   "recurso": "Ebook Central",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://ebookcentral.proquest.com/lib/bibliounc-ebooks/home.action",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 1.6,
-  "revisado": "2026-12-10T17:05:29.387Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba ebookcentral.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:37:39.541Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Education Research Index",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/?accountid=25548&selectids=10000449,1007399",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-10T17:05:35.240Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:37:47.781Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Eric",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/?accountid=25548&selectids=1007399",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:05:40.642Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:37:55.951Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Supplemental Education Index",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/suppeducationindex?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.7,
-  "revisado": "2026-12-10T17:05:46.399Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:04.191Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Agrícola",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/agricolamodule?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:05:51.882Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:12.204Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "ASFA: Aquatic Sciences and Fisheries Abstracts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfa?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-10T17:05:58.779Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:20.161Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 1: Biological Sciences & Living Resources",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfabiological?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-10T17:06:03.944Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:28.415Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 2: Ocean Technology, Policy & Non-Living Resources",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfaocean?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.8,
-  "revisado": "2026-12-10T17:06:09.745Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:36.759Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) 3: Aquatic Pollution & Environmental Quality",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfaaquaticpollution?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:06:14.982Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:45.242Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) Aquaculture Abstracts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfaaquaculture?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-10T17:06:20.614Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:38:53.509Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Aquatic Science & Fisheries Abstracts (ASFA) Marine Biotechnology Abstracts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/asfamarine?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:06:26.123Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:01.713Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Oceanic Abstracts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/oceanic?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:06:31.496Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:09.756Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Environmental Science Index",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/esindex?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-10T17:06:36.652Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:17.707Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Global Newsstream Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/globalnews?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:06:42.097Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:25.889Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Humanities Index",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/bhi?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:06:47.429Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:34.242Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Meteorological & Geoastrophysical Abstracts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/mgamodule?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:06:52.734Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:42.622Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Applied & Life Sciences",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1appliedlifesciences?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.7,
-  "revisado": "2026-12-10T17:06:59.482Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:50.957Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Advanced Technologies & Computer Science Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/advancedtechaerospace?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.8,
-  "revisado": "2026-12-10T17:07:06.276Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:39:59.251Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Engineering Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/engcoll?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:07:11.525Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:07.918Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Materials Science Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/mscoll?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:07:16.921Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:16.096Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Business",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1business?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 7.8,
-  "revisado": "2026-12-10T17:07:26.771Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:24.803Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Education",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1education?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.9,
-  "revisado": "2026-12-10T17:07:34.689Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:33.143Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Education Magazine Archive",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/ema?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.9,
-  "revisado": "2026-12-10T17:07:42.628Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:42.517Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Health & Nursing",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1healthnursing?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.5,
-  "revisado": "2026-12-10T17:07:50.201Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:50.759Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "British Nursing Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/britishnursingindexft?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:07:55.654Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:40:59.027Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Health & Medical Research Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/healthmedresearch?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:08:00.935Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:07.828Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Psychology",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1psychology?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 8.1,
-  "revisado": "2026-12-10T17:08:11.003Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:16.378Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Religion & Philosophy",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1religionphilosophy?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.5,
-  "revisado": "2026-12-10T17:08:17.484Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:24.608Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Philosophy Research Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/philosophyjournals?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 7,
-  "revisado": "2026-12-10T17:08:26.489Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:32.939Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Religion Archive Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/religionarchive?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.8,
-  "revisado": "2026-12-10T17:08:33.328Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:41.154Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Social Sciences",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1socialsciences?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 5.5,
-  "revisado": "2026-12-10T17:08:40.858Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:49.596Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Criminology Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/criminology?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:08:46.339Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:41:57.950Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Library & Information Science Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/libraryinformation?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 11.7,
-  "revisado": "2026-12-10T17:09:00.024Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:06.243Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Linguistics Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/linguistics1?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 4.5,
-  "revisado": "2026-12-10T17:09:06.530Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:14.590Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Politics Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/politics?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.6,
-  "revisado": "2026-12-10T17:09:13.133Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:22.960Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Sociology & Social Sciences Collection",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/sociologysocialsciences?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:09:18.561Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:31.185Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "ProQuest One Sustainability",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pq1sustainability?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 6.4,
-  "revisado": "2026-12-10T17:09:26.995Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:40.201Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: Business",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlbusiness?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:09:32.468Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:48.417Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: Health & Medicine",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlhealth?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:09:37.806Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:42:56.794Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: History",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlhistory?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:09:43.225Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:05.113Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: Literature & Language",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrllitlang?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:09:48.600Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:13.451Z",
   "origen": "equipo",
-  "disponibilidad": 0.949,
-  "validaciones": 39
+  "disponibilidad": 0.925,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: Science & Technology",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlscitech?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.5,
-  "revisado": "2026-12-10T17:09:54.082Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:21.629Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: Social Sciences",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlsocsci?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:09:59.310Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:29.997Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Research Library: The Arts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/pqrlarts?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-10T17:10:04.415Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:45.111Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: Business",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerbusiness?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:10:09.650Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:43:53.417Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: Health & Medicine",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerhealth?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:10:15.047Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:05.153Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: History",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerhistory?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.1,
-  "revisado": "2026-12-10T17:10:20.199Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:13.510Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: Literature & Language",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerlitlang?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:10:25.600Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:21.716Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 39
+  "disponibilidad": 0.975,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: Science & Technology",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerscitech?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:10:30.822Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:30.908Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: Social Sciences",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careersocsci?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.4,
-  "revisado": "2026-12-10T17:10:36.216Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:39.271Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Career & Technical Education Database: The Arts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/careerarts?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:10:41.476Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:47.681Z",
   "origen": "equipo",
-  "disponibilidad": 0.923,
-  "validaciones": 39
+  "disponibilidad": 0.9,
+  "validaciones": 40
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Business",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletebusiness?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:10:46.684Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:44:55.859Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Health & Medicine",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletehealth?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3,
-  "revisado": "2026-12-10T17:10:51.750Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:04.104Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 39
+  "disponibilidad": 0.95,
+  "validaciones": 40
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: History",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletehistory?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:10:56.993Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:12.290Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 38
+  "disponibilidad": 0.974,
+  "validaciones": 39
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Literature & Language",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletelitlang?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:11:02.256Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.5,
+  "revisado": "2026-12-11T13:45:20.623Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 38
+  "disponibilidad": 0.949,
+  "validaciones": 39
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Science & Technology",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletescitech?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:11:07.575Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:29.075Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 38
+  "disponibilidad": 0.949,
+  "validaciones": 39
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: Social Sciences",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletesocsci?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.3,
-  "revisado": "2026-12-10T17:11:12.920Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:37.439Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 38
+  "disponibilidad": 0.974,
+  "validaciones": 39
  },
  {
   "recurso": "Canadian Business & Current Affairs Database: The Arts",
   "proveedor": "ProQuest",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.proquest.com/cbcacompletearts?accountid=25548",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 3.2,
-  "revisado": "2026-12-10T17:11:18.176Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba www.proquest.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:45.529Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 38
+  "disponibilidad": 0.974,
+  "validaciones": 39
  },
  {
   "recurso": "El Tiempo",
   "proveedor": "El Tiempo",
   "url": "https://itmsp.museknowledge.com/UniAgu?url=https://www.eltiempo.com/login",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
    "proxy": "ok",
    "login": "ok",
-   "sitio": "ok"
+   "sitio": "falla"
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 1.1,
-  "revisado": "2026-12-10T17:11:21.309Z",
+  "falla": "Contenido inesperado",
+  "detalle": "No aparece: Credenciales de acceso El Tiempo",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:45:53.775Z",
   "origen": "equipo",
-  "disponibilidad": 0.974,
-  "validaciones": 38
+  "disponibilidad": 0.949,
+  "validaciones": 39
  },
  {
   "recurso": "Revista Derecho y Sociedad",
@@ -1686,28 +1686,28 @@
   "falla": "Error de conexión",
   "detalle": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://revistas-unicordoba-edu-co.recursoselectronicos.uniagustiniana.edu.co/index.php/dersoc",
   "carga_s": 0,
-  "revisado": "2026-12-10T17:11:23.372Z",
+  "revisado": "2026-12-11T13:45:56.520Z",
   "origen": "equipo",
   "disponibilidad": 0,
-  "validaciones": 38
+  "validaciones": 39
  },
  {
   "recurso": "E-Libro",
   "proveedor": "e-Libro",
   "url": "https://itmsp.museknowledge.com/UniAgu?qurl=https%3A%2F%2Felibro.net%2Fes%2Flc%2Funiagustiniana%2Finicio%2F",
-  "estado": "Disponible",
+  "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "ok"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "",
-  "detalle": "",
-  "carga_s": 1.8,
-  "revisado": "2026-12-10T17:11:27.216Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba elibro.net",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:46:03.976Z",
   "origen": "equipo",
-  "disponibilidad": 1,
-  "validaciones": 38
+  "disponibilidad": 0.974,
+  "validaciones": 39
  },
  {
   "recurso": "Bibliotele",
@@ -1715,16 +1715,16 @@
   "url": "https://itmsp.museknowledge.com/UniAgu?groupID=1&action=source&sourceID=Bibliotele",
   "estado": "Con falla",
   "etapas": {
-   "proxy": "ok",
-   "login": "ok",
-   "sitio": "falla"
+   "proxy": "falla",
+   "login": null,
+   "sitio": null
   },
-  "falla": "Contenido inesperado",
-  "detalle": "No aparece: Continuar viendo",
-  "carga_s": 7.2,
-  "revisado": "2026-12-10T17:11:36.440Z",
+  "falla": "Dominio inesperado",
+  "detalle": "Dominio final itmsp.museknowledge.com, se esperaba academic.bibliotele.com",
+  "carga_s": 5.4,
+  "revisado": "2026-12-11T13:46:12.279Z",
   "origen": "equipo",
-  "disponibilidad": 0.868,
-  "validaciones": 38
+  "disponibilidad": 0.846,
+  "validaciones": 39
  }
 ]
